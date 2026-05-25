@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+groq
+pypdf
+pdfplumber
+python-dotenv
+httpx
